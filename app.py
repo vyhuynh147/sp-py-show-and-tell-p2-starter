@@ -15,8 +15,9 @@ def mspaulino():
     name = request.args.get("name","softball")
     return render_template("mspaulino.html", name=name)
 
+# route for vy 
 @app.route('/vy')
 def vy():
-    name = request.args.get("name","softball")
+    name = request.args.get("name","keychain")
     return render_template("vy.html", name=name)
 
