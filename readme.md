@@ -12,20 +12,20 @@
 ## Investigate Project Structure
 Part 1: Answer the questions:  
 1. Look at `index.html`, what do you think `<ul>` and `<li>` do?
-
+   <ul> unordered list starts  and <li> created bullet points
 2. Where are the images located? Write the path:  
-
+ /static/images/
 
 3. Fill in the comments below about what each folder is for:
 ```text
 flask-show-and-tell/
-├── app.py              # 
-├── requirements.txt    # 
-├── static/             #
-│   └── images/         # 
-└── templates/          #
-    ├── index.html      # 
-    └── mspaulino.html  # 
+├── app.py              # It has flask route/application and pass variable to template
+├── requirements.txt    # module or library for the whole project
+├── static/             # a folder and it hold image 
+│   └── images/         #  has the image use on the website 
+└── templates/          # a folder has the html pages
+    ├── index.html      # the homepage of the website 
+    └── mspaulino.html  # mspaulino page 
 ```
 
 # Part 1: Create routes
