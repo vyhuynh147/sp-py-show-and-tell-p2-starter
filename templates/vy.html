@@ -2,6 +2,12 @@
 <html lang="en">
 <head>
     <style>
+        
+        body {
+            border-style: dashed;
+            max-width: 750px;
+            margin: 0 auto;
+        }
         h1 {
             font-size: 40px;
             color:lightblue;
@@ -26,21 +32,46 @@
             margin:0 auto;
             align-items: center;
         }
+
+        .button {
+            display: inline-block;
+            margin: 8px 8px 0 0;
+            padding: 10px 16px;
+            border-radius: 10px;
+            color:black;
+            font-family: 'Times New Roman', Times, serif;
+            box-shadow: 5px,10px ;
+            background-color: lightskyblue;
+            font-size: 15px;
+            /* align-items: center; */
+
+        }
+
+        .screen {
+            background-color: blue;
+        }
         
     </style>
     <title> Vy's Keychain</title>
 </head>
 <body>
-    <a href="/"> Back to home </a>
-    <h1> Vy's Keychain <br/> </h1>
 
-    <div>
-        <h3> What is it? </h3>
-        <p> It is a Keychain, I got it from my auntie in Vietnam </p>
+    <div class ="screen">
+   
+    <h1> Vy's Keychain </h1>
+
+        <div>
+            <h3> What is it? </h3>
+            <p> It is a Keychain, I got it from my auntie in Vietnam </p>
+
         <div>
             <img src="/static/images/IMG_2794.jpeg" alt=" key chain" width="400">
+            
         </div>
-    </div>
+        <a class="button" href="/"> Back to home </a>
+
+
+     </div>
 
 </body>
 </html>
